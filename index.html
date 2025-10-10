@@ -5,19 +5,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Souvik Ruhidas - Resume</title>
-    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-    <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
-    <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-transparent bg-transparent fixed-top">
         <div class="container-fluid">
             <div class="ms-auto">
-                <!-- Single theme toggle button -->
                 <button class="btn btn-dark theme-toggle" id="themeToggleBtn">
                     <i class="bi bi-moon-fill" id="themeIcon"></i>
                 </button>
@@ -25,306 +22,149 @@
         </div>
     </nav>
     <div class="container py-4">
-        <!-- Header -->
         <header class="mb-5">
-            <h1 class="display-4">SOUVIK RUHIDAS</h1>
-            <p class="lead">
-                I am a college student who firmly believes in applying knowledge practically, valuing its real-world
-                application over theoretical understanding.
-            </p>
-            <div class="contact-info">
-                <p><i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu</p>
-                <p><i class="fas fa-phone"></i> +91 9444359046</p>
-                <p>
-                    <i class="fas fa-globe"></i>
-                    <a href="https://souvik8426.netlify.app/" target="_blank">My Portfolio Site</a>
-                </p>
-                <p>
-                    <i class="fas fa-envelope"></i>
-                    <a href="mailto:souvikdas8426@gmail.com">souvikdas8426@gmail.com</a>
-                </p>
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1 class="display-4">SOUVIK RUHIDAS</h1>
+                    <p class="lead">
+                        Full-Stack Developer | React, Next.js, Node.js
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <div class="contact-info text-md-end">
+                        <p><i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu</p>
+                        <p><i class="fas fa-phone"></i> +91 9444359046</p>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:souvikdas8426@gmail.com">souvikdas8426@gmail.com</a></p>
+                        <p><i class="fas fa-globe"></i> <a href="https://souvik8426.netlify.app/" target="_blank">Portfolio Site</a></p>
+                        <p><i class="fab fa-linkedin"></i> <a href="#" target="_blank">LinkedIn Profile</a></p> <p><i class="fab fa-github"></i> <a href="#" target="_blank">GitHub Profile</a></p> </div>
+                </div>
             </div>
         </header>
 
-        <!-- Education Timeline -->
+        <section id="technical-skills" class="mb-5">
+            <h2 class="section-title">Technical Skills</h2>
+            <ul class="list-unstyled">
+                <li><strong>Frontend:</strong> React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS</li>
+                <li><strong>Backend:</strong> Node.js, Express.js, Python</li>
+                <li><strong>Databases & BaaS:</strong> MongoDB, Firebase, SQL</li>
+                <li><strong>Tools & DevOps:</strong> Git, Bash, Vercel</li>
+            </ul>
+        </section>
+
+        <section id="projects" class="mb-5">
+            <h2 class="section-title">Projects</h2>
+             <div class="project-item">
+                <h5>XMetX - Web3 Talent Exchange Platform</h5>
+                <p>
+                    Co-developed a Web3 skill-bartering platform from scratch during a competitive 24-hour hackathon, leading the frontend development to deliver a complete, functional user interface under an extreme deadline. Designed the logic for an innovative fuzzy-matching search algorithm using vector embeddings; the system ranked talent based on skills, project history, and demonstrated efficiency with AI development tools.
+                </p>
+                <a href="https://xmetx.netlify.app/" target="_blank" class="me-3"><i class="fas fa-external-link-alt"></i> View Project</a>
+                <a href="#" target="_blank"><i class="fab fa-github"></i> View Code</a> </div>
+            <div class="project-item">
+                <h5>EventSphere</h5>
+                <p>
+                    Engineered a resilient payment processing module by integrating the Razorpay API, implementing comprehensive error handling for edge cases like transaction failures and network timeouts to ensure a reliable user checkout experience. Architected the full-stack system using the MERN stack and Firebase for real-time database operations.
+                </p>
+                <a href="https://eventspherebookings.netlify.app/" target="_blank" class="me-3"><i class="fas fa-external-link-alt"></i> View Project</a>
+                <a href="#" target="_blank"><i class="fab fa-github"></i> View Code</a> </div>
+            </section>
+
+        <section id="internships" class="mb-5">
+            <h2 class="section-title">Internships</h2>
+            <div class="internship-item">
+                <h5><strong>Talentronaut</strong> - Full-Stack Developer, Chennai</h5>
+                <span class="timeline-date">July 2024 - Ongoing</span>
+                <ul class="mt-2">
+                    <li>Owned the end-to-end development of the primary corporate website using Next.js, directly contributing to the company's online presence and client engagement funnel.</li>
+                    <li>Engineered and integrated secure backend APIs for dynamic content and user contact forms, ensuring reliable data flow and performance.</li>
+                    <li>Operated with a high degree of autonomy in a student-led team, taking initiative to solve problems and deliver features without direct senior supervision.</li>
+                </ul>
+            </div>
+        </section>
+
         <section id="education" class="mb-5">
             <h2 class="section-title">Education</h2>
             <div class="timeline">
-                <!-- Timeline Item 1 -->
                 <div class="timeline-item">
-                    <div class="timeline-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <div class="timeline-content">
-                        <h5>Kendriya Vidyalaya Bhandup</h5>
-                        <span class="timeline-date">June 2019 - May 2020</span>
-                        <p>Middle School - Grade 10 | CGPA: 8.6</p>
-                    </div>
-                </div>
-                <!-- Timeline Item 2 -->
-                <div class="timeline-item">
-                    <div class="timeline-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <div class="timeline-content">
-                        <h5>Kendriya Vidyalaya Ashok Nagar</h5>
-                        <span class="timeline-date">September 2021 - December 2022</span>
-                        <p>High School - Grade 12 | CGPA: 7.0</p>
-                    </div>
-                </div>
-                <!-- Timeline Item 3 -->
-                <div class="timeline-item">
-                    <div class="timeline-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
+                    <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
                     <div class="timeline-content">
                         <h5>SRM Institute Of Science and Technology</h5>
                         <span class="timeline-date">September 2022 - April 2026</span>
                         <p>Bachelor of Technology | CGPA: 7.7</p>
                     </div>
                 </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="timeline-content">
+                        <h5>Kendriya Vidyalaya Ashok Nagar</h5>
+                        <span class="timeline-date">September 2021 - December 2022</span>
+                        <p>High School - Grade 12 | CGPA: 7.0</p>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- Skills -->
-        <section id="skills" class="mb-5">
-            <h2 class="section-title">Skills</h2>
-            <ul class="list-unstyled">
-                <li>
-                    <strong>Operating Systems:</strong> Understanding of and familiarity with operating systems like
-                    Windows, Linux, and MacOS(beginner level).
-                </li>
-                <li>
-                    <strong>Problem-Solving Skills:</strong> Ability to analyze complex problems and develop efficient
-                    solutions.
-                </li>
-                <li>
-                    <strong>Communication Skills:</strong> Strong written and verbal communication skills to effectively
-                    convey technical concepts to both technical and non-technical audiences.
-                </li>
-                <li>
-                    <strong>Continuous Learning:</strong> Demonstrable passion for learning new technologies and staying
-                    updated with the latest industry trends.
-                </li>
-            </ul>
-        </section>
-
-        <!-- Technical Skills -->
-        <section id="technical-skills" class="mb-5">
-            <h2 class="section-title">Technical Skills</h2>
-            <ul class="list-unstyled">
-                <li>HTML, CSS, JS, React Js & Ts, Bootstrap, Tailwind</li>
-                <li>Python, Bash, Git</li>
-                <li>Firebase, Mongo Db, SQL</li>
-            </ul>
-        </section>
-
-        <!-- Internships -->
-        <section id="volunteering" class="mb-5">
-            <h2 class="section-title">Internships</h2>
-            <ul class="list-unstyled">
-                <li>
-                    <strong>Talentronaut</strong> - Full-Stack Dev, Chennai (July 2024 - Ongoing)
-                    <a href="https://drive.google.com/file/d/102VDg4QlUQ4Z42lMYW1sLAf4egX0os4-/view?usp=sharing"
-                        target="_blank">
-                        <i class="fas fa-external-link-alt"></i> Offer Letter
-                    </a>
-                </li>
-            </ul>
-        </section>
-
-        <!-- Certifications -->
-        <section id="certifications" class="mb-5">
-            <h2 class="section-title">Certifications</h2>
-            <ul class="list-unstyled">
-                <li>
-                    <strong>IBMZ Datathon</strong> - IBM
-                    <a href="https://drive.google.com/file/d/1erCtnQsIelXhEFIpfIeSYVuF0JwfhC2V/view?usp=sharing"
-                        target="_blank">
-                        <i class="fas fa-external-link-alt"></i> Link
-                    </a>
-                </li>
-                <li>
-                    <strong>Web Development</strong> - Teachnook
-                    <a href="https://drive.google.com/file/d/106ejSDwmLLBL7Q22rfzLyHhdgFLixO65/view?usp=sharing"
-                        target="_blank">
-                        <i class="fas fa-external-link-alt"></i> Link
-                    </a>
-                </li>
-                <li>
-                    <strong>Java Script</strong> - DevTown
-                    <a href="https://drive.google.com/file/d/11APBm6WqXpLzWdWAUq-tD9bgMZAHI0W2/view?usp=sharing"
-                        target="_blank">
-                        <i class="fas fa-external-link-alt"></i> Link
-                    </a>
-                </li>
-                <li>
-                    <strong>Entrepreneurship</strong> - IIT Madras
-                    <a href="https://drive.google.com/file/d/14G3cgQrcL79oCdGYw_pW1cHnQTAt8Kht/view?usp=sharing"
-                        target="_blank">
-                        <i class="fas fa-external-link-alt"></i> Link
-                    </a>
-                </li>
-            </ul>
-        </section>
-
-        <!-- Projects -->
-        <section id="projects" class="mb-5">
-            <h2 class="section-title">Projects</h2>
-            <div class="project-item">
-                <h5>Talentronaut</h5>
-                <p>
-                    Built Talentronaut, a full-stack corporate website using React, Next.js, and Tailwind CSS to
-                    showcase services, products, and case studies. Developed a responsive, SEO-optimized interface with
-                    dynamic content management and secure backend integrations for contact forms and API connectivity.
-                    Ensured accessibility, cross-device compatibility, and high performance. The platform highlights
-                    Talentronaut’s expertise in AI, Web3, SaaS, and custom solutions, serving as a professional hub for
-                    client engagement and business growth.
-                </p>
-                <a href="https://www.talentronaut.in/" target="_blank">
-                    <i class="fas fa-external-link-alt"></i> View Project
-                </a>
+        <section id="misc" class="mb-5">
+             <div class="row">
+                <div class="col-md-6">
+                    <h2 class="section-title">Certifications</h2>
+                    <ul class="list-unstyled">
+                        <li>IBMZ Datathon - IBM</li>
+                        <li>Web Development - Teachnook</li>
+                        <li>Java Script - DevTown</li>
+                        <li>Entrepreneurship - IIT Madras</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h2 class="section-title">Volunteering</h2>
+                    <ul class="list-unstyled">
+                        <li><strong>Magic Bus</strong> - Volunteer, Chennai (June 2024 - July 2024)</li>
+                        <li><strong>Muskurahat Foundation</strong> - Volunteer, Mumbai (June 2024)</li>
+                    </ul>
+                </div>
             </div>
-            <div class="project-item">
-                <h5>ThrottleTimeline</h5>
-                <p>
-                    Developed ThrottleTimeline, a full-stack automotive news and live updates platform featuring
-                    articles, real-time motorsport coverage, and category-based filtering. Built with React, Node.js,
-                    and WebSocket APIs for instant updates. Integrated dynamic content management, search
-                    functionality, and responsive UI optimized for desktop and mobile. The platform delivers curated
-                    automotive insights across supercars, EVs, classics, and motorsports, enhancing user engagement
-                    through timely, high-performance content delivery.
-
-                </p>
-                <a href="https://throttletimeline.netlify.app/" target="_blank">
-                    <i class="fas fa-external-link-alt"></i> View Project
-                </a>
-            </div>
-            <div class="project-item">
-                <h5>EventSphere</h5>
-                <p>
-                    Developed a full-stack Event Management System using React, Vite, Tailwind CSS, Express.js, and
-                    Firebase. Implemented secure authentication, real-time database operations, and Razorpay payment
-                    gateway integration for seamless transactions. Focused on scalability, performance optimization, and
-                    responsive UI to enhance user experience. </p>
-                <a href="https://eventspherebookings.netlify.app/" target="_blank">
-                    <i class="fas fa-external-link-alt"></i> View Project
-                </a>
-            </div>
-            <div class="project-item">
-                <h5>XMetX - Web3 Talent Exchange Platform</h5>
-                <p>
-                    Developed a comprehensive decentralized skill-trading platform using React, TypeScript, and
-                    Firebase, enabling professionals to barter services without monetary exchange. Built responsive UI
-                    components with shadcn/ui and Tailwind CSS, implemented advanced search functionality with fuzzy
-                    matching algorithms, integrated Firebase authentication and Firestore for real-time data management,
-                    and created Web3 deal management features with MetaMask integration. The platform includes user
-                    profiles, project portfolios, collaboration tools, and a sophisticated matching system with
-                    reputation scoring, demonstrating full-stack development expertise in modern web technologies and
-                    blockchain integration.
-                </p>
-                <a href="https://xmetx.netlify.app/" target="_blank">
-                    <i class="fas fa-external-link-alt"></i> View Project
-                </a>
-            </div>
-            <div class="project-item">
-                <h5>Datathon2024</h5>
-                <p>
-                    Designed and developed a Hackathon Website for our college department using React, Vite, and
-                    Tailwind CSS. Provided participants with real-time problem statements, event details, and guidelines
-                    through a responsive and user-friendly interface. Ensured fast performance and seamless navigation
-                    for an enhanced participant experience.
-                </p>
-                <a href="https://datathon2024.vercel.app/" target="_blank">
-                    <i class="fas fa-external-link-alt"></i> View Project
-                </a>
-            </div>
-            <div class="project-item">
-                <h5>Sales Stats Visualisation</h5>
-                <p>
-                    Creating an online platform to efficiently present and interpret store-collected data, enhancing
-                    accessibility and usability for users.
-                </p>
-                <a href="https://github.com/Souvik8426/Sales_Stats_Visualisation" target="_blank">
-                    <i class="fas fa-external-link-alt"></i> View Project
-                </a>
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <h2 class="section-title">Interests</h2>
+                    <ul class="list-unstyled">
+                        <li>Web Development</li>
+                        <li>Bike Riding</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h2 class="section-title">Languages</h2>
+                    <ul class="list-unstyled">
+                        <li>Hindi</li>
+                        <li>English</li>
+                        <li>Bengali</li>
+                    </ul>
+                </div>
             </div>
         </section>
 
-        <!-- Languages -->
-        <section id="languages" class="mb-5">
-            <h2 class="section-title">Languages</h2>
-            <ul class="list-unstyled">
-                <li>Hindi</li>
-                <li>English</li>
-                <li>Bengali</li>
-            </ul>
-        </section>
-
-        <!-- Interests -->
-        <section id="interests" class="mb-5">
-            <h2 class="section-title">Interests</h2>
-            <ul class="list-unstyled">
-                <li>
-                    <strong>Web Development:</strong> My interest in web development stems from a fascination with the
-                    intersection of creativity and technology. With a keen eye for design and a dedication to mastering
-                    the latest coding languages and frameworks.
-                </li>
-                <li>
-                    <strong>Bike Riding:</strong> Beyond the rush of wind and the thrill of the ride, I find solace and
-                    inspiration in the harmony between rider and machine, embracing the challenge of mastering both
-                    skill and intuition.
-                </li>
-            </ul>
-        </section>
-
-        <!-- Volunteering -->
-        <section id="volunteering" class="mb-5">
-            <h2 class="section-title">Volunteering</h2>
-            <ul class="list-unstyled">
-                <li>
-                    <strong>Magic Bus</strong> - Volunteer, Chennai (June 2024 - July 2024)
-                    <a href="https://www.magicbus.org/" target="_blank">
-                        <i class="fas fa-external-link-alt"></i> Visit Website
-                    </a>
-                </li>
-                <li>
-                    <strong>Muskurahat Foundation</strong> - Volunteer, Mumbai (June 2024)
-                    <a href="https://www.muskurahat.org.in/" target="_blank">
-                        <i class="fas fa-external-link-alt"></i> Visit Website
-                    </a>
-                </li>
-            </ul>
-        </section>
     </div>
 
-    <!-- Bootstrap JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Theme Toggle JavaScript -->
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             const themeToggleBtn = document.getElementById('themeToggleBtn');
             const themeIcon = document.getElementById('themeIcon');
-            let isDarkMode = true; // Start with dark mode (matches your CSS)
+            let isDarkMode = true; 
 
             themeToggleBtn.addEventListener('click', function () {
                 if (isDarkMode) {
-                    // Switch to light mode
                     document.body.classList.add('light-mode');
                     themeToggleBtn.classList.remove('btn-dark');
                     themeToggleBtn.classList.add('btn-light');
                     themeIcon.classList.remove('bi-moon-fill');
                     themeIcon.classList.add('bi-sun-fill');
                 } else {
-                    // Switch to dark mode
                     document.body.classList.remove('light-mode');
                     themeToggleBtn.classList.remove('btn-light');
                     themeToggleBtn.classList.add('btn-dark');
                     themeIcon.classList.remove('bi-sun-fill');
                     themeIcon.classList.add('bi-moon-fill');
                 }
-
-                // Toggle the mode
                 isDarkMode = !isDarkMode;
             });
         });
