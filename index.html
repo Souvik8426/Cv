@@ -4,171 +4,295 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Souvik Ruhidas - Resume</title>
+    <title>Souvik Ruhidas - CV</title>
+    <meta name="description"
+        content="CV of Souvik Ruhidas: Co-Founder of Allexor, full-stack and on-device AI developer building Sachiv and Corenyth." />
+    <meta property="og:title" content="Souvik Ruhidas - CV" />
+    <meta property="og:description"
+        content="Co-Founder @ Allexor | Full-Stack & On-device AI Developer | Building Sachiv and Corenyth." />
+    <meta property="og:type" content="profile" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <nav class="navbar navbar-expand-lg navbar-transparent bg-transparent fixed-top">
+    <nav class="navbar navbar-transparent bg-transparent fixed-top no-print">
         <div class="container-fluid">
-            <div class="ms-auto">
-                <button class="btn btn-dark theme-toggle" id="themeToggleBtn">
+            <div class="ms-auto d-flex gap-2">
+                <button class="btn btn-outline-info btn-sm" id="printBtn" title="Download as PDF">
+                    <i class="bi bi-download"></i> PDF
+                </button>
+                <button class="btn btn-dark theme-toggle" id="themeToggleBtn" title="Toggle theme">
                     <i class="bi bi-moon-fill" id="themeIcon"></i>
                 </button>
             </div>
         </div>
     </nav>
-    <div class="container py-4">
-        <header class="mb-5">
+    <div class="container py-4 page">
+        <header class="mb-4">
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <h1 class="display-4">SOUVIK RUHIDAS</h1>
                     <p class="lead">
-                        Full-Stack Developer | React, Next.js, Node.js
+                        Co-Founder @ Allexor | Full-Stack &amp; On-device AI Developer
                     </p>
                 </div>
                 <div class="col-md-6">
                     <div class="contact-info text-md-end">
-                        <p><i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Kolkata, India</p>
                         <p><i class="fas fa-phone"></i> +91 9444359046</p>
                         <p><i class="fas fa-envelope"></i> <a
                                 href="mailto:souvikdas8426@gmail.com">souvikdas8426@gmail.com</a></p>
-                        <p><i class="fas fa-globe"></i> <a href="https://imakewebsites.in/" target="_blank">Portfolio
-                                Site</a></p>
+                        <p><i class="fas fa-globe"></i> <a href="https://imakewebsites.in/"
+                                target="_blank">imakewebsites.in</a></p>
                         <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/souvik-ruhidas"
-                                target="_blank">LinkedIn
-                                Profile</a></p>
-                        <p><i class="fab fa-github"></i> <a href="https://github.com/Souvik8426" target="_blank">GitHub
-                                Profile</a></p>
+                                target="_blank">linkedin.com/in/souvik-ruhidas</a></p>
+                        <p><i class="fab fa-github"></i> <a href="https://github.com/Souvik8426"
+                                target="_blank">github.com/Souvik8426</a></p>
                     </div>
                 </div>
             </div>
         </header>
 
-        <section id="technical-skills" class="mb-5">
-            <h2 class="section-title">Technical Skills</h2>
-            <ul class="list-unstyled">
-                <li><strong>Frontend:</strong> React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS,
-                    Vite</li>
-                <li><strong>Backend:</strong> Node.js, Express.js, Python</li>
-                <li><strong>Databases & BaaS:</strong> MongoDB, Firebase, SQL</li>
-                <li><strong>AI / ML:</strong> XGBoost, BERT Embeddings, MLP, Groq LLM, scikit-learn</li>
-                <li><strong>APIs & Integrations:</strong> Razorpay, EmailJS, Google Sheets API, Uber H3</li>
-                <li><strong>Tools & DevOps:</strong> Git, Bash, Vercel, Netlify, Render</li>
-            </ul>
+        <section id="summary" class="mb-5">
+            <h2 class="section-title">Profile</h2>
+            <p>
+                Co-founder of <a href="https://allexor.com" target="_blank">Allexor</a>, leading the technical side:
+                building and maintaining client websites and publishing Android apps on Google Play. Currently
+                building two AI assistants for Android: <strong>Sachiv</strong>, selected for the
+                <strong>Sarvam Startup Program</strong>, and <strong>Corenyth</strong>, an open-source assistant that
+                runs a fine-tuned LLM fully offline on the phone. Technical Associate at HIGHONAI, an India-based AI
+                community. B.Tech in Computer Science &amp; Engineering (Big Data Analytics) from SRM IST.
+            </p>
+        </section>
+
+        <section id="experience" class="mb-5">
+            <h2 class="section-title">Experience</h2>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <h5><strong>Allexor</strong> - Co-Founder (Technology)</h5>
+                    <span class="entry-meta">2025 - Present</span>
+                </div>
+                <div class="entry-sub">Digital growth agency: web, apps, social media and performance marketing ·
+                    <a href="https://allexor.com" target="_blank">allexor.com</a>
+                </div>
+                <ul>
+                    <li>Own the technical side of the agency end to end: scoping, building, deploying and maintaining
+                        every client website and app.</li>
+                    <li>Built and maintain client sites including <a href="https://vrufoundation.org"
+                            target="_blank">VRU Foundation</a> (Chennai-based nonprofit) and <a
+                            href="https://keerthika.me" target="_blank">keerthika.me</a> (academic portfolio for an
+                        AI/ML researcher), as well as allexor.com itself.</li>
+                    <li>Build and publish Android apps on Google Play under the <a
+                            href="https://play.google.com/store/apps/developer?id=Allexor" target="_blank">Allexor
+                            developer account</a> (2s Milk, Corenyth).</li>
+                    <li>Stack: Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Firebase, Vercel, Flutter.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <h5><strong>HIGHONAI</strong> - Technical Associate</h5>
+                    <span class="entry-meta">Nov 2026 - Present</span>
+                </div>
+                <div class="entry-sub">India-based AI community that gives builders a stage to showcase their projects
+                    and onboard their first users</div>
+                <ul>
+                    <li>Develop and maintain the community website, including its SEO and indexing through Google
+                        Search Console and Bing Webmaster Tools.</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <h5><strong>Talentronaut</strong> - Full-Stack Developer &amp; Tech Lead (Internship)</h5>
+                    <span class="entry-meta">Jul 2025 - Sep 2025</span>
+                </div>
+                <div class="entry-sub">Chennai, Tamil Nadu · On-site</div>
+                <ul>
+                    <li>Promoted to Tech Lead; guided a team of student developers delivering client projects and
+                        LinksUs, a Talentronaut product.</li>
+                    <li>Redesigned and rebuilt the company website, talentronaut.in, in 2025. The version live today
+                        was rebuilt by another team after my tenure and is not my work.</li>
+                    <li>Delivered websites for 20+ small-business clients end to end, from requirements gathering to
+                        deployment, including <a href="https://ecs-seychelles.com/" target="_blank">ECS
+                            Seychelles</a>.</li>
+                    <li>Built lead-capture forms with EmailJS to streamline client contact management.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="products" class="mb-5">
+            <h2 class="section-title">Products &amp; Open Source</h2>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <h5>Sachiv - AI Assistant for Android</h5>
+                    <span class="entry-meta">Closed Beta</span>
+                </div>
+                <ul>
+                    <li>Personal AI assistant that plans tasks, sets reminders and answers questions by chat in English
+                        and Indian languages, with tasks and chat history stored on the device.</li>
+                    <li>Built with Flutter; the backend runs on Sarvam AI's infrastructure.</li>
+                    <li>Selected for the <strong>Sarvam Startup Program</strong> (Oct 2026).</li>
+                </ul>
+                <div class="entry-links">
+                    <a href="https://imakewebsites.in/sachiv" target="_blank">
+                        <i class="fas fa-external-link-alt"></i> imakewebsites.in/sachiv</a>
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <h5>Corenyth - Offline AI Assistant for Android</h5>
+                    <span class="entry-meta">2026 - Present · Open source (Apache-2.0)</span>
+                </div>
+                <ul>
+                    <li>Local-first personal assistant for tasks, exact reminders, follow-up check-ins and personal
+                        memory, with no internet permission and no account.</li>
+                    <li>Runs a LoRA fine-tune of Qwen3-0.6B (quantized GGUF, about 364 MB) on the phone through
+                        llama.cpp.</li>
+                    <li>Built with Flutter/Dart and Kotlin; SQLite with FTS4 for memory search; AlarmManager for exact
+                        reminders. Published on Google Play (alpha).</li>
+                </ul>
+                <div class="entry-links">
+                    <a href="https://corenyth.in" target="_blank">
+                        <i class="fas fa-external-link-alt"></i> corenyth.in</a>
+                    <a href="https://github.com/Souvik8426/Corenyth" target="_blank">
+                        <i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.corenyth.assistant" target="_blank">
+                        <i class="fab fa-google-play"></i> Google Play</a>
+                </div>
+            </div>
         </section>
 
         <section id="projects" class="mb-5">
             <h2 class="section-title">Projects</h2>
-            <div class="project-item">
-                <h5>Nutricraver - Location-Aware Nutrition Recommendation Engine</h5>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <h5>imakewebsites.in - Personal Portfolio</h5>
+                    <a class="entry-meta" href="https://imakewebsites.in" target="_blank">
+                        <i class="fas fa-external-link-alt"></i> imakewebsites.in</a>
+                </div>
                 <p>
-                    Engineered an intelligent nutrition recommendation system using Groq LLM integration for adaptive
-                    meal optimization. Implemented Hindsight memory bank architecture to persistently retain and
-                    retrieve user preferences, allergies, and location-based patterns for contextual suggestions.
-                    Integrated Uber H3 geospatial indexing for location-aware restaurant filtering. Built a
-                    nutrition-driven recommendation engine that analyzes cart items and generates specific add-ons or
-                    swaps to close nutrient gaps while preserving user cravings. Frontend built with Next.js and
-                    Firebase authentication.
+                    Portfolio and studio site showcasing client and product work; also hosts Sachiv's product page,
+                    beta waitlist and policies.
                 </p>
-                <a href="https://nutricraver.netlify.app/" target="_blank" class="me-3">
-                    <i class="fas fa-external-link-alt"></i> View Project
-                </a>
-                <a href="https://github.com/Souvik8426/Nutricraver" target="_blank">
-                    <i class="fab fa-github"></i> View Code
-                </a>
             </div>
-            <div class="project-item">
-                <h5>ML-Guardian - LLM Hallucination Detection</h5>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <h5>allexor.com - Agency Website</h5>
+                    <a class="entry-meta" href="https://allexor.com" target="_blank">
+                        <i class="fas fa-external-link-alt"></i> allexor.com</a>
+                </div>
                 <p>
-                    Built a real-time hallucination detection pipeline for Large Language Models (LLMs) that operates in
-                    black-box settings. Implemented atomic claim decomposition, rich statistical/semantic/behavioral
-                    feature
-                    engineering, and multiple back-end classifiers, including classical ML models and BERT
-                    embedding–based
-                    XGBoost and MLP pipelines trained on FEVER-style datasets, exposed through a prediction engine for
-                    classifying responses as factual or hallucinated. Integrated a minimal UI layer to trigger
-                    predictions
-                    and visualize model outputs.
+                    Allexor's own site: services, client portfolio, case studies and industry-specific landing pages
+                    built for SEO.
                 </p>
-                <a href="#" class="me-3 disabled" aria-disabled="true" style="pointer-events: none; opacity: 0.5;">
-                    <i class="fas fa-external-link-alt"></i> View Project
-                </a>
-                <a href="https://github.com/Souvik8426/ML-Guardian" target="_blank">
-                    <i class="fab fa-github"></i> View Code
-                </a>
             </div>
-            <div class="project-item">
-                <h5>EventSphere - Event Booking Platform</h5>
-                <p>
-                    Engineered a resilient payment processing module by integrating the Razorpay API, implementing
-                    comprehensive error handling for edge cases like transaction failures and network timeouts to ensure
-                    a reliable user checkout experience. Architected the full-stack system using the MERN stack and
-                    Firebase for real-time database operations. [NOTE: The backend is hosted in render so it takes a
-                    minute to wake up, please be patient when testing the payment flow]
-                </p>
-                <a href="https://eventspherebookings.netlify.app/" target="_blank" class="me-3"><i
-                        class="fas fa-external-link-alt"></i> View Project</a>
-                <a href="https://github.com/Souvik8426/EventSphereBookings" target="_blank"><i
-                        class="fab fa-github"></i> View Code</a>
+
+            <div class="entry">
+                <h5>Client Builds at Allexor</h5>
+                <ul>
+                    <li><a href="https://vrufoundation.org" target="_blank">VRU Foundation</a> - website for a
+                        Chennai-based nonprofit working on education, employability and well-being.</li>
+                    <li><a href="https://keerthika.me" target="_blank">keerthika.me</a> - academic portfolio for an
+                        AI/ML researcher.</li>
+                    <li><a href="https://play.google.com/store/apps/details?id=in.twosmilk.app" target="_blank">2s
+                            Milk</a> - Android app, built and published on Google Play.</li>
+                </ul>
             </div>
         </section>
 
-        <section id="internships" class="mb-5">
-            <h2 class="section-title">Professional Experience & Leadership</h2>
-            <div class="internship-item mb-4">
-                <h5><strong>Talentronaut</strong> - Full-Stack Developer & Team Lead, Chennai</h5>
-                <span class="timeline-date">July 2024 - Ongoing</span>
-                <ul class="mt-2">
-                    <li>Promoted to Team Lead, responsible for guiding a team of student developers and overseeing the
-                        successful delivery of multiple client projects.</li>
-                    <li>Executed a complete redesign and rebuild of the primary corporate website (<a
-                            href="https://talentronaut.in" target="_blank">talentronaut.in</a>), significantly improving
-                        its professional appearance and user experience.</li>
-                    <li>Engineered end-to-end client websites, implementing robust lead capture systems using EmailJS
-                        and Google Sheets API integration to streamline client contact management.</li>
-                    <li>Independently managed the full project lifecycle for over 20 clients, from initial requirements
-                        gathering to deployment. Key projects include <a href="https://ecs-seychelles.com/"
-                            target="_blank">ECS-Seychelles</a> and <a href="https://basilwoodschennai.in/"
-                            target="_blank">Basilwoods Chennai</a>.</li>
-                </ul>
-            </div>
-            <div class="internship-item">
-                <h5><strong>Datathon 2024</strong> - Hackathon Lead & Lead Developer (SRM Ramapuram)</h5>
-                <span class="timeline-date">Part of Datatrix '24 Fest</span>
-                <ul class="mt-2">
-                    <li>Led the core organizational team for the BDA department's flagship hackathon, coordinating event
-                        logistics, promotions, and the overall participant experience.</li>
-                    <li>Designed, developed, and deployed the official event website (<a
-                            href="https://datathon2024.vercel.app/" target="_blank">datathon2024</a>)
-                        using React and Vite, creating a central for problem statements and guidelines.</li>
-                </ul>
-            </div>
+        <section id="achievements" class="mb-5">
+            <h2 class="section-title">Achievements</h2>
+            <ul>
+                <li><strong>Sarvam Startup Program</strong> (Oct 2026) - Sachiv, by Allexor, was selected and received
+                    ₹25,000 in API credits plus full access to Sarvam's speech-to-text, text-to-speech, LLM,
+                    translation and document-digitization APIs.</li>
+            </ul>
+        </section>
+
+        <section id="technical-skills" class="mb-5">
+            <h2 class="section-title">Technical Skills</h2>
+            <ul class="list-unstyled skills">
+                <li><strong>Frontend:</strong> React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS,
+                    Vite</li>
+                <li><strong>Backend:</strong> Node.js, Express.js, Python, REST APIs</li>
+                <li><strong>Mobile:</strong> Flutter, Dart, Kotlin, Google Play publishing</li>
+                <li><strong>AI / ML:</strong> On-device LLMs (llama.cpp, GGUF), LoRA fine-tuning, Sarvam APIs, Groq
+                    LLM, XGBoost, BERT embeddings, scikit-learn</li>
+                <li><strong>Databases &amp; BaaS:</strong> PostgreSQL, MongoDB, Firebase, SQLite, SQL</li>
+                <li><strong>3D &amp; Motion:</strong> Three.js, GSAP, Framer Motion</li>
+                <li><strong>APIs &amp; Integrations:</strong> Razorpay, EmailJS, Uber H3</li>
+                <li><strong>SEO:</strong> Google Search Console, Bing Webmaster Tools, on-page &amp; technical SEO</li>
+                <li><strong>Tools &amp; DevOps:</strong> Git, Bash, Vercel, Netlify, Render</li>
+            </ul>
         </section>
 
         <section id="education" class="mb-5">
             <h2 class="section-title">Education</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
-                    <div class="timeline-content">
-                        <h5>SRM Institute Of Science and Technology</h5>
-                        <span class="timeline-date">September 2022 - April 2026</span>
-                        <p>Bachelor of Technology | CGPA: 7.7</p>
+            <div class="edu-list">
+                <div class="edu-item">
+                    <div class="edu-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/7/7a/SRM_Institute_of_Science_and_Technology_Logo.svg"
+                            alt="SRM Institute of Science and Technology logo">
+                    </div>
+                    <div class="flex-grow-1">
+                        <div class="entry-head">
+                            <h5>SRM Institute of Science and Technology</h5>
+                            <span class="entry-meta">2022 - 2026</span>
+                        </div>
+                        <p>B.Tech in Computer Science &amp; Engineering (Big Data Analytics) | CGPA: 7.9</p>
                     </div>
                 </div>
-                <div class="timeline-item">
-                    <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
-                    <div class="timeline-content">
-                        <h5>Kendriya Vidyalaya Ashok Nagar</h5>
-                        <span class="timeline-date">September 2021 - December 2022</span>
-                        <p>High School - Grade 12 | CGPA: 7.0</p>
+                <div class="edu-item">
+                    <div class="edu-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/b/ba/KVS_SVG_logo.svg"
+                            alt="Kendriya Vidyalaya Sangathan logo">
+                    </div>
+                    <div class="flex-grow-1">
+                        <div class="entry-head">
+                            <h5>Kendriya Vidyalaya Ashok Nagar</h5>
+                            <span class="entry-meta">Class of 2022</span>
+                        </div>
+                        <p>Class XII | CGPA: 7.0</p>
                     </div>
                 </div>
             </div>
+        </section>
+
+        <section id="leadership" class="mb-5">
+            <h2 class="section-title">Leadership &amp; Volunteering</h2>
+            <div class="entry">
+                <div class="entry-head">
+                    <h5><strong>Datathon 2024</strong> - Hackathon Lead &amp; Lead Developer (SRM Ramapuram)</h5>
+                    <span class="entry-meta">Datatrix '24 Fest</span>
+                </div>
+                <ul>
+                    <li>Led the core organizing team for the BDA department's flagship hackathon, coordinating
+                        logistics, promotions and the overall participant experience.</li>
+                    <li>Designed, developed and deployed the official event website using React and Vite, the central
+                        hub for problem statements and guidelines.</li>
+                </ul>
+            </div>
+            <ul class="list-unstyled">
+                <li><strong><a
+                            href="https://drive.google.com/file/d/1U8bZ0ExKlUYzjGsZswwDMpPn__4Z4FVf/view?usp=drive_link"
+                            target="_blank">Magic Bus</a></strong> - Volunteer, Chennai (Jun 2024 - Jul 2024)</li>
+                <li><strong><a
+                            href="https://drive.google.com/file/d/1-njWWVYHpxY9JIsWsbKjJaq31VErLWCy/view?usp=drive_link"
+                            target="_blank">Muskurahat Foundation</a></strong> - Volunteer, Mumbai (Jun 2024)</li>
+            </ul>
         </section>
 
         <section id="misc" class="mb-5">
@@ -177,42 +301,20 @@
                     <h2 class="section-title">Certifications</h2>
                     <ul class="list-unstyled">
                         <li><a href="https://drive.google.com/file/d/1erCtnQsIelXhEFIpfIeSYVuF0JwfhC2V/view?usp=drive_link"
-                                target="_blank">IBMZ Datathon </a>- IBM</li>
+                                target="_blank">IBMZ Datathon</a> - IBM</li>
                         <li><a href="https://drive.google.com/file/d/106ejSDwmLLBL7Q22rfzLyHhdgFLixO65/view?usp=drive_link"
-                                target="_blank">Web Development </a>- Teachnook</li>
+                                target="_blank">Web Development</a> - Teachnook</li>
                         <li><a href="https://drive.google.com/file/d/11APBm6WqXpLzWdWAUq-tD9bgMZAHI0W2/view?usp=drive_link"
-                                target="_blank">JavaScript </a>- DevTown</li>
+                                target="_blank">JavaScript</a> - DevTown</li>
                         <li><a href="https://drive.google.com/file/d/14G3cgQrcL79oCdGYw_pW1cHnQTAt8Kht/view?usp=drive_link"
-                                target="_blank">Entrepreneurship </a>- IIT Madras</li>
-                    </ul>
-                </div>
-                <div class="col-md-6">
-                    <h2 class="section-title">Volunteering</h2>
-                    <ul class="list-unstyled">
-                        <li><strong><a
-                                    href="https://drive.google.com/file/d/1U8bZ0ExKlUYzjGsZswwDMpPn__4Z4FVf/view?usp=drive_link"
-                                    target="_blank">Magic Bus</a></strong> - Volunteer, Chennai (June 2024 - July 2024)
-                        </li>
-                        <li><strong><a
-                                    href="https://drive.google.com/file/d/1-njWWVYHpxY9JIsWsbKjJaq31VErLWCy/view?usp=drive_link"
-                                    target="_blank">Muskurahat Foundation</a></strong> - Volunteer, Mumbai (June 2024)
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="row mt-4">
-                <div class="col-md-6">
-                    <h2 class="section-title">Interests</h2>
-                    <ul class="list-unstyled">
-                        <li>Web Development</li>
-                        <li>Bike Riding</li>
+                                target="_blank">Entrepreneurship</a> - IIT Madras</li>
                     </ul>
                 </div>
                 <div class="col-md-6">
                     <h2 class="section-title">Languages</h2>
                     <ul class="list-unstyled">
-                        <li>Hindi</li>
                         <li>English</li>
+                        <li>Hindi</li>
                         <li>Bengali</li>
                     </ul>
                 </div>
@@ -227,6 +329,10 @@
             const themeToggleBtn = document.getElementById('themeToggleBtn');
             const themeIcon = document.getElementById('themeIcon');
             let isDarkMode = true;
+
+            document.getElementById('printBtn').addEventListener('click', function () {
+                window.print();
+            });
 
             themeToggleBtn.addEventListener('click', function () {
                 if (isDarkMode) {

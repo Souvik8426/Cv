@@ -1,102 +1,326 @@
-    /* Global Styles */
-    body {
-      background-color: #000000;
-      color: #ffffff;
-      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-      margin: 0;
-      padding: 0;
-      transition: background-color 0.3s, color 0.3s;
-    }
+/* Global Styles */
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  transition: background-color 0.3s, color 0.3s;
+}
 
-    body.light-mode {
-      background-color: #ffffff;
-      color: #000000;
-    }
+body.light-mode {
+  background-color: #ffffff;
+  color: #000000;
+}
 
-    .navbar {
-      padding: 10px 20px;
-    }
+.navbar {
+  padding: 10px 20px;
+}
 
-    .theme-toggle-container {
-      display: flex;
-      gap: 10px;
-    }
+a {
+  color: #17a2b8;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
 
-    /* Custom styling for the toggle buttons */
-    .btn-theme {
-      border-radius: 20px;
-      padding: 5px 15px;
-    }
+a:hover {
+  color: #0dcaf0;
+}
 
-    a {
-      color: #17a2b8;
-      text-decoration: none;
-    }
+/* Keep content clear of the fixed toolbar */
+.page {
+  padding-top: 3.5rem !important;
+}
 
-    a:hover {
-      color: #0dcaf0;
-    }
+h1.display-4 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
 
-    .section-title {
-      border-bottom: 2px solid #444;
-      padding-bottom: 5px;
-      margin-bottom: 20px;
-    }
+.lead {
+  font-weight: 400;
+}
 
-    .contact-info i {
-      margin-right: 8px;
-    }
+.section-title {
+  font-weight: 600;
+  border-bottom: 2px solid #444;
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+}
 
-    /* Improved Education Timeline Styles */
-    .timeline {
-      position: relative;
-      margin: 2rem 0;
-    }
+section p {
+  line-height: 1.6;
+}
 
-    /* Each timeline item as a flex container */
-    .timeline-item {
-      display: flex;
-      align-items: flex-start;
-      margin-bottom: 1rem;
-      /* More compact spacing */
-    }
+.contact-info p {
+  margin-bottom: 6px;
+}
 
-    .timeline-icon {
-      width: 40px;
-      height: 40px;
-      background: #1e1e1e;
-      border: 2px solid #fff;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1rem;
-      color: #fff;
-      flex-shrink: 0;
-      margin-right: 1rem;
-    }
+.contact-info i {
+  width: 1.1em;
+  margin-right: 8px;
+  text-align: center;
+}
 
-    .timeline-content h5 {
-      margin-top: 0;
-      margin-bottom: 0.25rem;
-    }
+/* Experience / product / project entries */
+.entry {
+  margin-bottom: 1.25rem;
+}
 
-    .timeline-date {
-      font-size: 0.85rem;
-      color: #aaa;
-      margin-bottom: 0.5rem;
-      display: block;
-    }
+.entry:last-child {
+  margin-bottom: 0;
+}
 
-    .timeline-content p {
-      margin: 0;
-    }
+.entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
 
-    /* List styles for other sections */
-    .list-unstyled li {
-      margin-bottom: 10px;
-    }
+.entry h5 {
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
 
-    .project-item {
-      margin-bottom: 20px;
-    }
+.entry-meta {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+a.entry-meta {
+  color: #17a2b8;
+}
+
+.entry-sub {
+  font-size: 0.9rem;
+  color: #bbb;
+  margin-bottom: 0.3rem;
+}
+
+.entry p {
+  margin-bottom: 0.3rem;
+}
+
+.entry ul,
+section > ul:not(.list-unstyled) {
+  padding-left: 1.25rem;
+  margin-top: 0.3rem;
+  margin-bottom: 0.3rem;
+}
+
+.entry li,
+section > ul li {
+  margin-bottom: 0.25rem;
+}
+
+.entry-links a {
+  margin-right: 1rem;
+}
+
+.list-unstyled li {
+  margin-bottom: 6px;
+}
+
+/* Education */
+.edu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.edu-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.edu-logo {
+  width: 84px;
+  height: 52px;
+  flex-shrink: 0;
+  background: #fff;
+  border-radius: 8px;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edu-logo img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.edu-item h5 {
+  font-weight: 600;
+  margin-bottom: 0.15rem;
+}
+
+.edu-item p {
+  margin: 0;
+}
+
+/* Light mode */
+body.light-mode .entry-meta {
+  color: #555;
+}
+
+body.light-mode .entry-sub {
+  color: #444;
+}
+
+body.light-mode .section-title {
+  border-bottom-color: #ccc;
+}
+
+body.light-mode .edu-logo {
+  border: 1px solid #ddd;
+}
+
+/* Print / PDF: always light, compact, no toolbar */
+@media print {
+  /* Zero page margin leaves no room for the browser's date/URL header and
+     footer; the page padding below (repeated on every page) is the margin */
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  html {
+    font-size: 12px;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  body,
+  body.light-mode {
+    background: #fff !important;
+    color: #111 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    max-width: 100% !important;
+    padding: 12mm 15mm !important;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  header .col-md-6:first-child {
+    flex: 0 0 62%;
+    max-width: 62%;
+  }
+
+  header .col-md-6:last-child {
+    flex: 0 0 38%;
+    max-width: 38%;
+  }
+
+  #misc .col-md-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .contact-info {
+    text-align: right;
+    font-size: 0.9rem;
+  }
+
+  .contact-info p {
+    margin-bottom: 2px;
+  }
+
+  .display-4 {
+    font-size: 2.3rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .lead {
+    font-size: 1.05rem;
+    margin-bottom: 0;
+  }
+
+  h5 {
+    font-size: 1.05rem;
+  }
+
+  .section-title {
+    font-size: 1.25rem;
+    border-bottom: 2px solid #ccc;
+    margin-bottom: 8px;
+    padding-bottom: 4px;
+    break-after: avoid;
+  }
+
+  header.mb-4,
+  section.mb-5 {
+    margin-bottom: 14px !important;
+  }
+
+  /* Same cyan links as the website, slightly deeper so they read well on paper */
+  a,
+  a.entry-meta {
+    color: #128a9e !important;
+    text-decoration: none;
+  }
+
+  .entry-meta {
+    color: #666 !important;
+  }
+
+  .entry-sub {
+    color: #555 !important;
+  }
+
+  .entry {
+    margin-bottom: 10px;
+  }
+
+  /* Keep a heading with its first lines, but let long entries flow
+     across pages instead of leaving big blank gaps */
+  .entry-head,
+  .entry-sub,
+  .entry h5 {
+    break-after: avoid;
+  }
+
+  li,
+  .edu-item,
+  .list-unstyled li {
+    break-inside: avoid;
+  }
+
+  section p {
+    line-height: 1.45;
+    margin-bottom: 4px;
+  }
+
+  .entry li,
+  section > ul li {
+    margin-bottom: 2px;
+  }
+
+  .list-unstyled li {
+    margin-bottom: 3px;
+  }
+
+  .edu-list {
+    gap: 8px;
+  }
+
+  .edu-logo {
+    width: 64px;
+    height: 40px;
+    padding: 3px;
+    border: 1px solid #ddd;
+  }
+}
