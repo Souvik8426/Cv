@@ -6,10 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Souvik Ruhidas - CV</title>
     <meta name="description"
-        content="CV of Souvik Ruhidas: Co-Founder of Allexor, full-stack and on-device AI developer building Sachiv and Corenyth." />
+        content="CV of Souvik Ruhidas: AI-native full-stack and product engineer, Co-Founder of Allexor, building Corenyth (on-device AI) and Sachiv. Open to Bengaluru, remote, or relocation." />
     <meta property="og:title" content="Souvik Ruhidas - CV" />
     <meta property="og:description"
         content="Co-Founder @ Allexor | Full-Stack & On-device AI Developer | Building Sachiv and Corenyth." />
+        content="AI-native Full-Stack &amp; Product Engineer | Co-Founder @ Allexor | Building Corenyth and Sachiv | Open to Bengaluru, remote, or relocation" />
     <meta property="og:type" content="profile" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,7 +40,10 @@
                 <div class="col-md-6">
                     <h1 class="display-4">SOUVIK RUHIDAS</h1>
                     <p class="lead">
-                        Co-Founder @ Allexor | Full-Stack &amp; On-device AI Developer
+                        AI-Native Full-Stack &amp; Product Engineer
+                    </p>
+                    <p class="availability">
+                        Open to Bengaluru, remote, or relocation
                     </p>
                 </div>
                 <div class="col-md-6">
@@ -62,13 +66,68 @@
         <section id="summary" class="mb-5">
             <h2 class="section-title">Profile</h2>
             <p>
-                Co-founder of <a href="https://allexor.com" target="_blank">Allexor</a>, leading the technical side:
-                building and maintaining client websites and publishing Android apps on Google Play. Currently
-                building two AI assistants for Android: <strong>Sachiv</strong>, selected for the
-                <strong>Sarvam Startup Program</strong>, and <strong>Corenyth</strong>, an open-source assistant that
-                runs a fine-tuned LLM fully offline on the phone. Technical Associate at HIGHONAI, an India-based AI
-                community. B.Tech in Computer Science &amp; Engineering (Big Data Analytics) from SRM IST.
+                Full-stack and product engineer who ships complete products with AI coding agents: I define the
+                architecture and specs, direct the agents, review every diff, then debug, test and deploy.
+                Co-founded <a href="https://allexor.com" target="_blank">Allexor</a>, where I deliver client websites
+                and Google Play apps, and I am building <strong>Corenyth</strong>, an open-source Android assistant
+                that runs a fine-tuned LLM fully offline, and <strong>Sachiv</strong>, selected for the
+                <strong>Sarvam Startup Program</strong>. Looking for an early-stage team where I can own real
+                features, ship fast and learn how a startup is built from zero. B.Tech in Computer Science &amp;
+                Engineering (Big Data Analytics), SRM IST, 2026.
             </p>
+        </section>
+
+        <section id="products" class="mb-5">
+            <h2 class="section-title">Featured Products</h2>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <h5>Corenyth - Offline AI Assistant for Android</h5>
+                    <span class="entry-meta">2026 - Present · Alpha · Open source (Apache-2.0) · Open testing on Google Play</span>
+                </div>
+                <ul>
+                    <li>Local-first assistant for tasks, exact reminders, follow-up check-ins and personal memory.
+                        The release build has no internet permission, no account and no analytics.</li>
+                    <li>Runs a LoRA fine-tune of Qwen3-0.6B (quantized GGUF, about 364 MB) on the phone through
+                        llama.cpp, built with the Android NDK and bridged over JNI. The model file is verified by
+                        size and SHA-256 before it is loaded.</li>
+                    <li>Architecture rule: the model interprets, code acts. The LLM only emits grammar-constrained JSON
+                        plans; app code validates them, resolves dates deterministically and writes through an
+                        operation journal, with a rule-engine fallback when no model is installed.</li>
+                    <li>Flutter/Dart UI over a Kotlin native layer; SQLite with FTS4 for memory search; AlarmManager
+                        for exact reminders that recover after reboot, clock and timezone changes. Documented
+                        architecture, static analysis, unit and widget tests, and a frozen evaluation set with
+                        development and held-out cases.</li>
+                </ul>
+                <div class="entry-links">
+                    <a href="https://corenyth.in" target="_blank">
+                        <i class="fas fa-external-link-alt"></i> corenyth.in</a>
+                    <a href="https://github.com/Souvik8426/Corenyth" target="_blank">
+                        <i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.corenyth.assistant" target="_blank">
+                        <i class="fab fa-google-play"></i> Google Play</a>
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <h5>Sachiv - AI Assistant for Android</h5>
+                    <span class="entry-meta">Closed beta · Sarvam Startup Program (Oct 2026)</span>
+                </div>
+                <ul>
+                    <li>Personal AI assistant that plans tasks, sets reminders and answers questions by chat in English
+                        and Indian languages. Tasks, reminders and chat history are stored on the device.</li>
+                    <li>Built with Flutter and powered by Sarvam AI's APIs. Beta testers sign in with Google and use
+                        free credits, one small credit per AI reply.</li>
+                    <li>Selected for the <strong>Sarvam Startup Program</strong> (Oct 2026), receiving ₹25,000 in API
+                        credits and access to Sarvam's speech-to-text, text-to-speech, LLM, translation and
+                        document-digitization APIs.</li>
+                </ul>
+                <div class="entry-links">
+                    <a href="https://imakewebsites.in/sachiv" target="_blank">
+                        <i class="fas fa-external-link-alt"></i> imakewebsites.in/sachiv</a>
+                </div>
+            </div>
         </section>
 
         <section id="experience" class="mb-5">
@@ -83,15 +142,17 @@
                     <a href="https://allexor.com" target="_blank">allexor.com</a>
                 </div>
                 <ul>
-                    <li>Own the technical side of the agency end to end: scoping, building, deploying and maintaining
-                        every client website and app.</li>
-                    <li>Built and maintain client sites including <a href="https://vrufoundation.org"
-                            target="_blank">VRU Foundation</a> (Chennai-based nonprofit) and <a
-                            href="https://keerthika.me" target="_blank">keerthika.me</a> (academic portfolio for an
-                        AI/ML researcher), as well as allexor.com itself.</li>
-                    <li>Build and publish Android apps on Google Play under the <a
+                    <li>Own the technical side end to end: scoping, building, deploying and maintaining every client
+                        website and app, from first call to production.</li>
+                    <li>Built and maintain client sites including VRU Foundation (Chennai-based nonprofit),
+                        <a href="https://keerthika.me" target="_blank">keerthika.me</a> (academic portfolio for an
+                        AI/ML researcher) and allexor.com itself.</li>
+                    <li>Publish Android apps on Google Play under the <a
                             href="https://play.google.com/store/apps/developer?id=Allexor" target="_blank">Allexor
-                            developer account</a> (2s Milk, Corenyth).</li>
+                            developer account</a>, including <a
+                            href="https://play.google.com/store/apps/details?id=in.twosmilk.app"
+                            target="_blank">2s Milk</a>, a dairy delivery app with scheduled deliveries, product
+                        reviews and monthly invoices.</li>
                     <li>Stack: Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Firebase, Vercel, Flutter.
                     </li>
                 </ul>
@@ -117,125 +178,65 @@
                 </div>
                 <div class="entry-sub">Chennai, Tamil Nadu · On-site</div>
                 <ul>
-                    <li>Promoted to Tech Lead; guided a team of student developers delivering client projects and
-                        LinksUs, a Talentronaut product.</li>
-                    <li>Redesigned and rebuilt the company website, talentronaut.in, in 2025. The version live today
-                        was rebuilt by another team after my tenure and is not my work.</li>
+                    <li>Promoted to Tech Lead within the internship; guided a team of student developers delivering
+                        client projects and LinksUs, a Talentronaut product.</li>
                     <li>Delivered websites for 20+ small-business clients end to end, from requirements gathering to
                         deployment, including <a href="https://ecs-seychelles.com/" target="_blank">ECS
                             Seychelles</a>.</li>
-                    <li>Built lead-capture forms with EmailJS to streamline client contact management.</li>
+                    <li>Redesigned and rebuilt the company website (2025) and built lead-capture forms with EmailJS
+                        to streamline client contact management.</li>
                 </ul>
             </div>
         </section>
 
-        <section id="products" class="mb-5">
-            <h2 class="section-title">Products &amp; Open Source</h2>
-
-            <div class="entry">
-                <div class="entry-head">
-                    <h5>Sachiv - AI Assistant for Android</h5>
-                    <span class="entry-meta">Closed Beta</span>
-                </div>
-                <ul>
-                    <li>Personal AI assistant that plans tasks, sets reminders and answers questions by chat in English
-                        and Indian languages, with tasks and chat history stored on the device.</li>
-                    <li>Built with Flutter; the backend runs on Sarvam AI's infrastructure.</li>
-                    <li>Selected for the <strong>Sarvam Startup Program</strong> (Oct 2026).</li>
-                </ul>
-                <div class="entry-links">
-                    <a href="https://imakewebsites.in/sachiv" target="_blank">
-                        <i class="fas fa-external-link-alt"></i> imakewebsites.in/sachiv</a>
-                </div>
-            </div>
-
-            <div class="entry">
-                <div class="entry-head">
-                    <h5>Corenyth - Offline AI Assistant for Android</h5>
-                    <span class="entry-meta">2026 - Present · Open source (Apache-2.0)</span>
-                </div>
-                <ul>
-                    <li>Local-first personal assistant for tasks, exact reminders, follow-up check-ins and personal
-                        memory, with no internet permission and no account.</li>
-                    <li>Runs a LoRA fine-tune of Qwen3-0.6B (quantized GGUF, about 364 MB) on the phone through
-                        llama.cpp.</li>
-                    <li>Built with Flutter/Dart and Kotlin; SQLite with FTS4 for memory search; AlarmManager for exact
-                        reminders. Published on Google Play (alpha).</li>
-                </ul>
-                <div class="entry-links">
-                    <a href="https://corenyth.in" target="_blank">
-                        <i class="fas fa-external-link-alt"></i> corenyth.in</a>
-                    <a href="https://github.com/Souvik8426/Corenyth" target="_blank">
-                        <i class="fab fa-github"></i> GitHub</a>
-                    <a href="https://play.google.com/store/apps/details?id=com.corenyth.assistant" target="_blank">
-                        <i class="fab fa-google-play"></i> Google Play</a>
-                </div>
-            </div>
+        <section id="workflow" class="mb-5">
+            <h2 class="section-title">How I Build</h2>
+            <ul>
+                <li><strong>Architecture first:</strong> data model, module boundaries and failure cases are decided
+                    and written down before any code is generated.</li>
+                <li><strong>Agent-driven delivery:</strong> I break the work into scoped tasks and direct coding
+                    agents (Claude Code and similar) to implement them.</li>
+                <li><strong>Review and debug:</strong> every diff is read, and I can trace and explain the code I
+                    ship.</li>
+                <li><strong>Verify and deploy:</strong> static analysis, tests and evaluation sets before release,
+                    then Vercel, Netlify or Google Play.</li>
+            </ul>
         </section>
 
         <section id="projects" class="mb-5">
-            <h2 class="section-title">Projects</h2>
-
+            <h2 class="section-title">Other Projects</h2>
             <div class="entry">
-                <div class="entry-head">
-                    <h5>imakewebsites.in - Personal Portfolio</h5>
-                    <a class="entry-meta" href="https://imakewebsites.in" target="_blank">
-                        <i class="fas fa-external-link-alt"></i> imakewebsites.in</a>
-                </div>
-                <p>
-                    Portfolio and studio site showcasing client and product work; also hosts Sachiv's product page,
-                    beta waitlist and policies.
-                </p>
-            </div>
-
-            <div class="entry">
-                <div class="entry-head">
-                    <h5>allexor.com - Agency Website</h5>
-                    <a class="entry-meta" href="https://allexor.com" target="_blank">
-                        <i class="fas fa-external-link-alt"></i> allexor.com</a>
-                </div>
-                <p>
-                    Allexor's own site: services, client portfolio, case studies and industry-specific landing pages
-                    built for SEO.
-                </p>
-            </div>
-
-            <div class="entry">
-                <h5>Client Builds at Allexor</h5>
                 <ul>
-                    <li><a href="https://vrufoundation.org" target="_blank">VRU Foundation</a> - website for a
-                        Chennai-based nonprofit working on education, employability and well-being.</li>
-                    <li><a href="https://keerthika.me" target="_blank">keerthika.me</a> - academic portfolio for an
-                        AI/ML researcher.</li>
-                    <li><a href="https://play.google.com/store/apps/details?id=in.twosmilk.app" target="_blank">2s
-                            Milk</a> - Android app, built and published on Google Play.</li>
+                    <li><strong>BeMine</strong> - interactive proposal web app built with React, Vite, TypeScript,
+                        Tailwind v4, Motion and a serverless Netlify Functions v2 + Netlify Blobs backend with shared
+                        types. Generates cryptographic 10-character link IDs (rejection sampling), secret-protected
+                        results with constant-time comparison, 48-hour auto-expiry with hourly scheduled cleanup,
+                        per-IP rate limiting (truncated SHA-256) and a server-side GIPHY proxy.
+                        <a href="https://beeemineee.netlify.app/" target="_blank">Live</a> ·
+                        <a href="https://github.com/Souvik8426/BeMine-" target="_blank">GitHub</a></li>
+                    <li><strong>EventSphere</strong> - event discovery and booking platform with authentication and
+                        Razorpay payments. React, TypeScript, Firebase and Tailwind frontend plus a Node/Express
+                        payments backend.</li>
+                    <li><strong>ML-Guardian</strong> - LLM hallucination detector that decomposes a response into
+                        claims and scores it with classical ML and BERT-embedding pipelines (Python).
+                        <a href="https://github.com/Souvik8426/ML-Guardian" target="_blank">GitHub</a></li>
+                    <li><strong>Datathon 2024</strong> - Hackathon Lead and Lead Developer for the BDA department's
+                        flagship event at SRM Ramapuram; built the official event site with React and Vite.</li>
                 </ul>
             </div>
-        </section>
-
-        <section id="achievements" class="mb-5">
-            <h2 class="section-title">Achievements</h2>
-            <ul>
-                <li><strong>Sarvam Startup Program</strong> (Oct 2026) - Sachiv, by Allexor, was selected and received
-                    ₹25,000 in API credits plus full access to Sarvam's speech-to-text, text-to-speech, LLM,
-                    translation and document-digitization APIs.</li>
-            </ul>
         </section>
 
         <section id="technical-skills" class="mb-5">
             <h2 class="section-title">Technical Skills</h2>
             <ul class="list-unstyled skills">
                 <li><strong>Frontend:</strong> React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS,
-                    Vite</li>
-                <li><strong>Backend:</strong> Node.js, Express.js, Python, REST APIs</li>
+                    Vite, Three.js, GSAP, Framer Motion</li>
+                <li><strong>Backend:</strong> Node.js, Express.js, Netlify Functions, Python, REST APIs, Razorpay</li>
                 <li><strong>Mobile:</strong> Flutter, Dart, Kotlin, Google Play publishing</li>
-                <li><strong>AI / ML:</strong> On-device LLMs (llama.cpp, GGUF), LoRA fine-tuning, Sarvam APIs, Groq
-                    LLM, XGBoost, BERT embeddings, scikit-learn</li>
-                <li><strong>Databases &amp; BaaS:</strong> PostgreSQL, MongoDB, Firebase, SQLite, SQL</li>
-                <li><strong>3D &amp; Motion:</strong> Three.js, GSAP, Framer Motion</li>
-                <li><strong>APIs &amp; Integrations:</strong> Razorpay, EmailJS, Uber H3</li>
-                <li><strong>SEO:</strong> Google Search Console, Bing Webmaster Tools, on-page &amp; technical SEO</li>
-                <li><strong>Tools &amp; DevOps:</strong> Git, Bash, Vercel, Netlify, Render</li>
+                <li><strong>AI:</strong> On-device LLMs (llama.cpp, GGUF, JNI), LoRA fine-tuning,
+                    grammar-constrained generation, Sarvam APIs, BERT embeddings</li>
+                <li><strong>Data:</strong> PostgreSQL, MongoDB, Firebase, SQLite (FTS4), SQL</li>
+                <li><strong>Tools:</strong> AI coding agents, Git, Bash, Vercel, Netlify, Render, Google Search Console</li>
             </ul>
         </section>
 
@@ -255,44 +256,7 @@
                         <p>B.Tech in Computer Science &amp; Engineering (Big Data Analytics) | CGPA: 7.9</p>
                     </div>
                 </div>
-                <div class="edu-item">
-                    <div class="edu-logo">
-                        <img src="https://upload.wikimedia.org/wikipedia/en/b/ba/KVS_SVG_logo.svg"
-                            alt="Kendriya Vidyalaya Sangathan logo">
-                    </div>
-                    <div class="flex-grow-1">
-                        <div class="entry-head">
-                            <h5>Kendriya Vidyalaya Ashok Nagar</h5>
-                            <span class="entry-meta">Class of 2022</span>
-                        </div>
-                        <p>Class XII | CGPA: 7.0</p>
-                    </div>
-                </div>
             </div>
-        </section>
-
-        <section id="leadership" class="mb-5">
-            <h2 class="section-title">Leadership &amp; Volunteering</h2>
-            <div class="entry">
-                <div class="entry-head">
-                    <h5><strong>Datathon 2024</strong> - Hackathon Lead &amp; Lead Developer (SRM Ramapuram)</h5>
-                    <span class="entry-meta">Datatrix '24 Fest</span>
-                </div>
-                <ul>
-                    <li>Led the core organizing team for the BDA department's flagship hackathon, coordinating
-                        logistics, promotions and the overall participant experience.</li>
-                    <li>Designed, developed and deployed the official event website using React and Vite, the central
-                        hub for problem statements and guidelines.</li>
-                </ul>
-            </div>
-            <ul class="list-unstyled">
-                <li><strong><a
-                            href="https://drive.google.com/file/d/1U8bZ0ExKlUYzjGsZswwDMpPn__4Z4FVf/view?usp=drive_link"
-                            target="_blank">Magic Bus</a></strong> - Volunteer, Chennai (Jun 2024 - Jul 2024)</li>
-                <li><strong><a
-                            href="https://drive.google.com/file/d/1-njWWVYHpxY9JIsWsbKjJaq31VErLWCy/view?usp=drive_link"
-                            target="_blank">Muskurahat Foundation</a></strong> - Volunteer, Mumbai (Jun 2024)</li>
-            </ul>
         </section>
 
         <section id="misc" class="mb-5">
@@ -302,10 +266,6 @@
                     <ul class="list-unstyled">
                         <li><a href="https://drive.google.com/file/d/1erCtnQsIelXhEFIpfIeSYVuF0JwfhC2V/view?usp=drive_link"
                                 target="_blank">IBMZ Datathon</a> - IBM</li>
-                        <li><a href="https://drive.google.com/file/d/106ejSDwmLLBL7Q22rfzLyHhdgFLixO65/view?usp=drive_link"
-                                target="_blank">Web Development</a> - Teachnook</li>
-                        <li><a href="https://drive.google.com/file/d/11APBm6WqXpLzWdWAUq-tD9bgMZAHI0W2/view?usp=drive_link"
-                                target="_blank">JavaScript</a> - DevTown</li>
                         <li><a href="https://drive.google.com/file/d/14G3cgQrcL79oCdGYw_pW1cHnQTAt8Kht/view?usp=drive_link"
                                 target="_blank">Entrepreneurship</a> - IIT Madras</li>
                     </ul>
@@ -313,9 +273,7 @@
                 <div class="col-md-6">
                     <h2 class="section-title">Languages</h2>
                     <ul class="list-unstyled">
-                        <li>English</li>
-                        <li>Hindi</li>
-                        <li>Bengali</li>
+                        <li>English, Hindi, Bengali</li>
                     </ul>
                 </div>
             </div>
